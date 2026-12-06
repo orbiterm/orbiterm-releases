@@ -9,13 +9,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/atalaykarahan/orbiterm-releases/releases/latest/download/Orbiterm.dmg"><b>⬇&nbsp; Download for macOS</b></a>
+  <a href="https://github.com/orbiterm/orbiterm-releases/releases/latest/download/Orbiterm.dmg"><b>⬇&nbsp; Download for macOS</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/atalaykarahan/orbiterm-releases/releases/download/windows/Orbiterm-Setup.exe"><b>⬇&nbsp; Download for Windows</b></a>
+  <a href="https://github.com/orbiterm/orbiterm-releases/releases/download/windows/Orbiterm-Setup.exe"><b>⬇&nbsp; Download for Windows</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/atalaykarahan/orbiterm-releases/releases">All versions</a>
+  <a href="https://github.com/orbiterm/orbiterm-releases/releases">All versions</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/atalaykarahan/orbiterm">Source code</a>
+  <a href="https://github.com/orbiterm/orbiterm">Source code</a>
 </p>
 
 <p align="center"><sub>macOS 13 or later (Apple Silicon and Intel) · Windows 10 or 11 (64-bit) · works with Claude Code, Codex and Antigravity</sub></p>
@@ -76,7 +76,7 @@ You only download it once. When a new version is out, the app tells you and show
 - On Windows the same goes for your PC: Claude Code's files are in `%USERPROFILE%\.claude`, the server gets the Windows version, and the PC is known by a salted hash of Windows' MachineGuid.
 - Messages are stored on the server so they reach your friends; they aren't end-to-end encrypted.
 - Settings can hide your active time from friends and your name on the leaderboard.
-- No analytics or tracking libraries. The source code is available under the PolyForm Shield 1.0.0 license (source-available, not open source): [atalaykarahan/orbiterm](https://github.com/atalaykarahan/orbiterm).
+- No analytics or tracking libraries. The source code can be read (source-available, all rights reserved, not open source): [orbiterm/orbiterm](https://github.com/orbiterm/orbiterm).
 
 ---
 
@@ -111,4 +111,4 @@ Bir kez indirmen yeter. Yeni sürüm çıkınca uygulama haber verir ve yenilikl
 - Windows'ta da aynısı PC'n için geçerli: Claude Code'un dosyaları `%USERPROFILE%\.claude`'dadır, sunucuya Windows sürümü gider, PC'n Windows'un MachineGuid'inin tuzlanmış bir hash'iyle tanınır.
 - Mesajlar arkadaşlarına ulaşsın diye sunucuda saklanır; uçtan uca şifreli değildir.
 - Ayarlardan aktif süreni arkadaşlarından, adını leaderboard'dan gizleyebilirsin.
-- Hiçbir analitik ya da takip kütüphanesi yok. Kaynak kodu PolyForm Shield 1.0.0 lisansıyla görülebilir (açık kaynak değil, kaynağı erişilebilir): [atalaykarahan/orbiterm](https://github.com/atalaykarahan/orbiterm).
+- Hiçbir analitik ya da takip kütüphanesi yok. Kaynak kodu okunabilir (kaynağı erişilebilir, tüm hakları saklıdır, açık kaynak değil): [orbiterm/orbiterm](https://github.com/orbiterm/orbiterm).
